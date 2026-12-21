@@ -10,7 +10,7 @@ toc: false
 <div class="contact-section">
 <div class="contact-label">邮箱</div>
 <div class="contact-value">
-<a href="mailto:zzy_981526@163.com">zzy_981526@163.com</a>
+<a href="mailto:seeker_zzy@163.com">seeker_zzy@163.com</a>
 </div>
 </div>
 
