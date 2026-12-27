@@ -9,7 +9,7 @@ toc: false
 <div class="education-row">
 <div class="education-line education-line-primary">
 <span class="education-degree">博士</span>
-<span class="education-date">2022年9月－2026年12月21日</span>
+<span class="education-date">2022年9月－2026年12月</span>
 </div>
 <div class="education-line education-line-secondary">
 <span class="education-school">中国人民大学经济学院</span>
